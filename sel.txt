@@ -1,0 +1,14 @@
+merchant_name - //h1[contains(@class, 'text-3xl md:text-4xl font-bold mb-3')]/text()
+mcc - //section[contains(@id, 'description')]//p/a[contains(@href, '/mcc/')]/text()
+address - //section[contains(@id, 'description')]//p[contains(., 'Адрес торговой точки')]/text()
+geo_coords - //section[contains(@id, 'description')]//p[contains(., 'Геокоординаты: ')]/text()
+org_name - //h1[contains(@class, 'text-3xl md:text-4xl font-bold mb-3')]/text()
+org_description - //section[contains(@id, 'description')]//div/div/div[contains(@class, 'description_brand')]//text()
+merchant_href - //table[@class='finance-table']/tbody/tr/td/a/@href
+
+
+title - //main/div[@class="product-detail-page__title-wrapper"]//h1[@class="product-detail-page__title"]/text()
+author - //ul[@class="product-authors"]//li/a/text()
+description - //div[contains(@class,'product-description-short__text')]/text()
+price_amount - //div[@class='product-offer__price']//span[@class='product-offer-price__actual']/text()
+price_currency - берем из price_amount через split
